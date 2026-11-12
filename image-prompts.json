@@ -1,0 +1,45 @@
+{
+  "total": 4,
+  "images": [
+    {
+      "id": "IMG-001",
+      "section": "專長",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "filename": "IMG-001.png",
+      "prompt": "A child exploring different shapes and books at their own pace, a caring educator observing supportively, no diagnostic or clinical equipment. Landscape 4:3 composition with uncluttered focal subject and room around all edges. Warm editorial watercolor illustration, sunlit ivory background, muted golden ochre and botanical green palette, delicate paper texture, generous negative space, gentle and reassuring mood, respectful Taiwanese family context. Original conceptual illustration, not a photograph of Dr. Chen, no recognizable real person, no treatment claims. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "description": "用各種探索活動表現不同的學習步調。"
+    },
+    {
+      "id": "IMG-002",
+      "section": "專長",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "filename": "IMG-002.png",
+      "prompt": "An adult pausing beside a sunlit window, a notebook and a glass of water nearby, relaxed shoulders and a peaceful everyday atmosphere. Landscape 4:3 composition with uncluttered focal subject and room around all edges. Warm editorial watercolor illustration, sunlit ivory background, muted golden ochre and botanical green palette, delicate paper texture, generous negative space, gentle and reassuring mood, respectful Taiwanese family context. Original conceptual illustration, not a photograph of Dr. Chen, no recognizable real person, no treatment claims. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "description": "以日常停頓呈現壓力覺察。"
+    },
+    {
+      "id": "IMG-003",
+      "section": "專長",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "filename": "IMG-003.png",
+      "prompt": "A Taiwanese parent listening at eye level to a school-age child around a wooden table, warm attentive expressions. Landscape 4:3 composition with uncluttered focal subject and room around all edges. Warm editorial watercolor illustration, sunlit ivory background, muted golden ochre and botanical green palette, delicate paper texture, generous negative space, gentle and reassuring mood, respectful Taiwanese family context. Original conceptual illustration, not a photograph of Dr. Chen, no recognizable real person, no treatment claims. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "description": "表現平等傾聽的家庭對話。"
+    },
+    {
+      "id": "IMG-004",
+      "section": "專長",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "filename": "IMG-004.png",
+      "prompt": "A quiet reading corner with a comfortable chair, leafy plants, a notebook and soft morning sunlight, holistic everyday wellbeing without medical symbols. Landscape 4:3 composition with uncluttered focal subject and room around all edges. Warm editorial watercolor illustration, sunlit ivory background, muted golden ochre and botanical green palette, delicate paper texture, generous negative space, gentle and reassuring mood, respectful Taiwanese family context. Original conceptual illustration, not a photograph of Dr. Chen, no recognizable real person, no treatment claims. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "description": "以安靜閱讀角落表現身心關懷。"
+    }
+  ]
+}
